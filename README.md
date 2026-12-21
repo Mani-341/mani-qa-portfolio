@@ -1,19 +1,11 @@
-# Mani — QA & Automation Portfolio
+# Manikanta Madem — QA Automation Engineer Portfolio
 
-This is a responsive, single-page portfolio website built as a static HTML site.
+A responsive single-page portfolio website built with HTML and CSS.
 
-## Before publishing
-1. Confirm that the experience figure and project descriptions are accurate.
-2. Add your LinkedIn URL and (optionally) a professional email in the Contact section.
-3. Remove or revise any tool/project claim that you cannot confidently discuss in an interview.
+## Publish / update on GitHub Pages
+1. Replace the existing `index.html` in the `mani-qa-portfolio` repository with this updated file.
+2. Commit the change to the `main` branch.
+3. If GitHub Pages is already enabled, the published site will update automatically after deployment.
 
-## Publish with GitHub Pages
-1. Create a new **public** GitHub repository, for example `mani-qa-portfolio`.
-2. Upload `index.html` to the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch `main` and folder `/ (root)`, then save.
-6. Wait for GitHub Pages to publish. Your portfolio URL will look like:
-   `https://YOUR-GITHUB-USERNAME.github.io/mani-qa-portfolio/`
-
-The URL above is a format example, not a live URL. Replace the username with your actual GitHub username.
+## Accuracy and privacy
+The content is based on the resume details provided. Personal phone and email details are intentionally omitted from the public page; add a LinkedIn URL if you want a public contact route.
